@@ -10,10 +10,10 @@
     "check": "dripfunnel-check && tsc -p tsconfig.json"
   },
   "dependencies": {
-    "@dripfunnel/storefront-core": "3.5.0-dev.213",
     "next": "^16.3.6",
     "react": "^19.3.0",
-    "react-dom": "^19.3.0"
+    "react-dom": "^19.3.0",
+    "@shopevy/storefront-core": "5.0.0-dev.239"
   },
   "devDependencies": {
     "@types/node": "^26.6.3",

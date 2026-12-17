@@ -1,5 +1,5 @@
 import type { ReactNode } from 'react'
-import { ConsentBanner, ConsentSettingsButton, Link, PoweredBy, PreviewBanner, StoreLogo, useCart, useMenu, useStorefront, useWishlist } from '@dripfunnel/storefront-core/theme'
+import { ConsentBanner, ConsentSettingsButton, Link, MarketPicker, PoweredBy, PreviewBanner, StoreLogo, useCart, useMenu, useStorefront, useWishlist } from '@shopevy/storefront-core/theme'
 import { Menu } from './interactive/Menu'
 import { NavItem } from './interactive/NavItem'
 import { layout as styles } from './styles/layout'
@@ -32,8 +32,10 @@ export const Layout = ({ children }: { children: ReactNode }) => {
                 {t('common.nav.contact')}
               </Link>
             </nav>
+            <MarketPicker className={styles.marketMenu} />
           </Menu>
           <div className={styles.tools}>
+            <MarketPicker className={styles.market} />
             <Link href="/search/" className={styles.tool}>
               <svg className={styles.icon} viewBox="0 0 24 24" aria-hidden="true" focusable="false">
                 <circle cx="11" cy="11" r="6.5" />
